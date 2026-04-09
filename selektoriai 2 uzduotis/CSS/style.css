@@ -1,0 +1,20 @@
+.container {
+  width: 500px;
+  border: 2px solid darkslategray;
+  padding: 2em;
+  margin: 5em auto;
+}
+
+/* CSS stilius įterpti čia */
+li::before {
+  content: "★";
+  color: lightgray;
+}
+
+li {
+  list-style-type: none;
+}
+
+li.active:before {
+  color: goldenrod;
+}

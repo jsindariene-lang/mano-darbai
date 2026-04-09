@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+#container{
+    width: 90%;
+}
+
+p {
+   background-color:slateblue;
+   text-align: center;
+   color: aliceblue;
+   height: 3rem;
+   padding: 1rem;
+   margin: auto;
+}
+
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.grow {
+    flex-grow: 1;
+    flex-basis: 10rem;
+    height: 10rem;
+}
+
+.purple {
+    background-color: purple;
+}
+.rose {
+    background-color: rosybrown;
+}
+ .orange {
+    background-color: orange;
+ }
+
+ .grey {
+    background-color:whitesmoke
+ }

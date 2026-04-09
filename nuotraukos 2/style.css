@@ -1,0 +1,12 @@
+.foto {
+   
+    background-image: url("IMG/marpockstudios-cactus-2109210_1920-removebg-preview.png"), url("IMG/wolfgang_hasselmann-zebra-9944593_1920-removebg-preview.png"), url("IMG/wolfgang_hasselmann-desert-9985132_1920.jpg");
+    background-size: 15rem, 5rem, cover;
+    background-repeat: no-repeat;
+    background-position: 90px, 400px 300px, 
+    center;
+    
+    height: 40rem;
+    width: 40rem;
+
+}

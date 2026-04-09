@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formos-2</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;
+        margin: 0;
+        padding: 20px;
+      }
+      div {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        max-width: 500px;
+        margin: auto;
+      }
+      h1 {
+        text-align: center;
+        color: #333;
+      }
+      p {
+        margin-bottom: 15px;
+      }
+      label {
+        display: block;
+        margin-bottom: 5px;
+        color: #555;
+      }
+      input[type="text"],
+      input[type="color"] {
+        width: 30%;
+        padding: 8px;
+        box-sizing: content-box;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+      button {
+        display: block;
+        width: 50%;
+        padding: 10px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <form action="#" method="get"></form>
+      <h1>Uzpildykite forma:</h1>
+      <p><b>Visi laukai privalomi.</b></p>
+      <p>
+        <label for="Vardas">Vardas (is didziosios raides)</label>
+        <input
+          type="text"
+          id="Vardas (is didziosios raides)"
+          name="Vardas (is didziosios raides)"
+          placeholder="Vardas"/>
+      </p>
+      <p>
+        <label for="Jusu telefono numeris">Jusu telefono numeris</label>
+        <input
+          type="text"
+          id="Jusu telefono numeris"
+          name="Jusu telefono numeris"
+          placeholder="+370-xxx-xxxxxx"
+        />
+      </p>
+      <p>
+        <label for="El.pasto adresas">El.pasto adresas</label>
+        <input
+          type="text"
+          id="El.pasto adresas"
+          name="El.pasto adresas"
+          placeholder="el.p.adresas"/>
+      </p>
+      <p>
+        <label for="Jusu megstamiausios internetines svetaines adresas"
+          >Jusu megstamiausios internetines svetaines adresas: </label>
+        <input
+          type="text"
+          id="Jusu megstamiausios internetines svetaines adresas"
+          name="Jusu megstamiausios internetines svetaines adresas"
+          placeholder="url adresas"/>
+      </p>
+      <p>
+        <label for="Jusu gimimo data">Jusu gimimo data</label>
+        <input
+          type="text"
+          id="Jusu gimimo data"
+          name="Jusu gimimo data"
+          placeholder="yyyy-mm-dd"/>
+      </p>
+      <p>
+        <label for="Jusu amzius (18-65)">Jusu amzius (18-65)</label>
+        <input
+          type="text"
+          id="Jusu amzius (18-65)"
+          name="Jusu amzius (18-65)"
+          placeholder="nuo 18 iki 65 metu"/>
+      </p>
+      <p>
+        <label for="Jusu pasto kodas:">Jusu pasto kodas:</label>
+        <input
+          type="text"
+          id="Jusu pasto kodas:"
+          name="Jusu pasto kodas:"
+          placeholder="XX-01234"/>
+      </p>
+      <p>
+        <label for="juoda">Jusu megstamiausia spalva:</label>
+        <input type="color" name="juoda" id="juoda" />
+      </p>
+      <button>Pateikti</button>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0%;
+}
+
+#container {
+  max-width: 1200px;
+  min-width: 375px;
+  margin-inline: auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: "Playfair", sans-serif;
+  align-content: center;
+  gap: 2rem;
+  display: flex;
+  /* flex-direction: column; */
+}
+
+/* Antraste*/
+.header {
+  height: 25rem;
+  padding: 2rem;
+  background-image: url("../IMG/renegossner-water-8100724_1920.jpg");
+  background-size: cover;
+  background-clip: border-box;
+  background-repeat: no-repeat;
+  color: blue;
+}
+.navigation {
+  color: blue;
+  display: flex;
+  justify-content: space-between;
+}
+
+ul {
+  display: flex;
+  padding: initial;
+  list-style-type: none;
+  gap: 2rem;
+  & a {
+    text-decoration: none;
+    color: blue;
+  }
+}
+
+.span {
+  background-color: yellow;
+}
+
+/* Main dalis*/
+
+hr {
+  width: 15%;
+  color: yellow;
+  margin-bottom:  2rem;
+}
+
+.figure {
+  display: flex;
+  flex-wrap: wrap;
+  flex-grow: 2;
+  gap: 1rem;
+  align-items: center;
+}
+
+.img {
+  width: 23rem;
+  height: 10rem;
+  display: flex;
+  flex-grow: 2;
+  flex-wrap: wrap;
+}
+
+.article{
+width: 10rem;
+font-size: 0.7rem;
+flex-grow: 1;
+
+}
+
+.grid-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+}
+
+.features-and-services {
+  height: 25rem;
+  padding: 2rem;
+  background-color: rgb(244, 244, 244);
+}

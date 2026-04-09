@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+     div {
+        max-width: 400px;
+        margin: 0 auto;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+      h1 {
+        text-align: center;
+      }
+      p {
+        margin-bottom: 5px;
+      }
+      label {
+        display: block;
+        margin-bottom: 5px;
+      }
+      input,
+      select,
+      textarea {
+        width: 40%;
+        padding: 4px;
+        box-sizing: border-box;
+      }
+      button {
+        padding: 10px 20px;
+        margin-right: 10px;
+        border: none;
+        border-radius: 5px;
+        color:black
+        }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h1>Form Exercise</h1>
+      <p>
+        <label for="text-input">Text input</label>
+        <input id="text-input" type="text" placeholder="Enter text" />
+      </p>
+      <p>
+        <label for="password-input">Password input</label>
+        <input id="password-input" type="password" name="Password input" />
+      </p>
+      <p>
+        <label for="E-mail-input">E-mail input</label>
+        <input id="E-mail-input" type="email" name="E-mail input" />
+      </p>
+      <p>
+        <label for="URL input">URL input</label>
+        <input id="URL input" type="url" name="URL input" />
+      </p>
+      <p>
+        <label for="Search input">Search input</label>
+        <input id="Search input" type="search" name="Search input" />
+      </p>
+      <p>
+        <label for="Required input">Required input</label>
+        <input id="Required input" type="text" name="Required input" required />
+      </p>
+      <p>
+        <label for="Read-only input">Read-only input</label>
+        <input
+          id="Read-only input"
+          type="text"
+          name="Read-only input"
+          readonly
+          placeholder="Read-only text"
+        />
+      </p>
+      <p>
+        <label for="Disabled input">Disabled input</label>
+        <input id="Disabled input" type="text" name="Disabled input" disabled />
+      </p>
+      <p>
+        <label for="Single-select">Single-select</label>
+        <select id="Option 1" name="Single-select">
+          <option value="Option 1">Option 1</option>
+        </select>
+      </p>
+      <p>
+        <label for="Multiple-select">Multi-select</label>
+        <select id="Multiple-select" name="Multi-select" multiple>
+          <option value="Option 1">Option 1</option>
+          <option value="Option 2">Option 2</option>
+          <option value="Option 3">Option 3</option>
+        </select>
+      </p>
+      <p>
+        <label for="Checkbox">Checkbox</label>
+        <input type="checkbox" /> Check me
+      </p>
+      <p>
+        <label for="checkbox">Checkboxes</label>
+      </p>
+      <p><input type="checkbox" name="checkbox" /> Option A</p>
+      <p><input type="checkbox" name="checkbox" /> Option B</p>
+      <p><input type="checkbox" name="checkbox" /> Option C</p>
+      <p>
+        <label for="Radio">Radio buttons</label>
+      </p>
+      <p><input type="radio" name="radio" /> Option A</p>
+      <p><input type="radio" name="radio" /> Option B</p>
+      <p><input type="radio" name="radio" /> Option C</p>
+      <p>
+        <label for="File input">File input</label>
+        <input type="file" id="File input" name="File input" />
+      </p>
+      <p>
+        <label for="Textarea">Textarea</label>
+        <textarea id="Textarea" name="Textarea"></textarea>
+      </p>
+      <p>
+        <label for="`Date">Date</label>
+        <input type="text" id="Date" name="Date" placeholder="mm/dd/yyyy" />
+      </p>
+      <p>
+        <label for="`Number input">Number input</label>
+        <input
+          type="text"
+          id="Number input"
+          name="Number input"
+          placeholder="0"
+        />
+      </p>
+      <p>
+        <label for="`Range input">Range input</label>
+        <input
+          type="range"
+          id="Range input"
+          name="Range input"/>
+      </p>
+      <button type="submit">Save</button>
+      <button type="reset">Cancel</button>
+    </div>
+  </body>
+</html>

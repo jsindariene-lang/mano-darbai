@@ -1,0 +1,18 @@
+* {
+  box-sizing: border-box;
+}
+.box {
+  float: left;
+  width: 31%;
+  padding: 30px;
+  background-color: rgb(41, 40, 40);
+  color: aliceblue;
+  margin: 10px;
+}
+
+.clearfix {
+  content: "";
+  clear: both;
+  display: table;
+  background-color: darkgrey;
+}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formos - 1</title>
+    <style>
+      div {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      form {
+        width: 300px;
+        margin: auto;
+      }
+      label {
+        display:block;
+        margin-top: 5px;
+      }
+      input,
+      select {
+        padding: 10px;
+        margin-top: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <form action="#" method="get">
+        <p><label>Title</label></p>
+        <p>
+          <label for="Mr">Mr</label> <input type="radio" name="Mr" id="Mr"/>
+        </p>
+        <p>
+          <label for="Mrs">Mrs</label>
+          <input type="radio" name="Mrs" id="Mrs"/>
+        </p>
+        <p>
+          <label for="Miss">Miss</label>
+          <input type="radio" name="Miss" id="Miss" />
+        </p>
+        <p>
+          <label for="First name">First name</label>
+          <input type="text" name="First name" id="First name" />
+        </p>
+        <p>
+          <label for="Last name">Last name</label>
+          <input type="text" name="Last name" id="Last name" />
+        </p>
+        <p>
+          <label for="Phone number">Phone number</label>
+          <input type="text" name="Phone number" id="Phone number" />
+        </p>
+        <p>
+          <label for="Password">Password</label>
+          <input type="Password" name="Password" id="Password" />
+        </p>
+        <p>
+          <label for="Country">Country</label>
+          <input type="text" name="Country" id="Country" value="China" />
+        </p>
+        <p>
+          <input type="checkbox" name="I agree to the  terms and conditions " id="I agree to the terms and conditions "
+          />
+          <label for="I agree to the terms and conditions "
+            >I agree to the<a href="terms and conditions">terms and conditions</a
+            ></label>
+        </p>
+        <button type="submit">Sign up</button>
+        <button type="reset">Reset form</button>
+      </form>
+    </div>
+  </body>
+</html>

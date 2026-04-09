@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+}
+.container {
+  background-color: lightgrey;
+  width: 30rem;
+  padding: 1rem;
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.foto-1 {
+  width: 28rem;
+  height: 20rem;
+  flex-direction: column;
+}
+
+.wrap-1 {
+  flex-direction: column;
+  width: 28rem;
+  display: flex;
+}
+
+img {
+  width: 7rem;
+  height: 5rem;
+  gap: 1;
+  display: flex;
+  flex-direction: row;
+}
+
+.wrap {
+  width: 29rem;
+  display: flex;
+  flex-direction: row;
+  gap: 1;
+}
+.left {
+  flex-wrap: wrap;
+}
+
+.rght {
+  flex-wrap: wrap;
+}

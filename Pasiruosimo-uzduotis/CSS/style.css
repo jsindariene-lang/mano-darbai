@@ -1,0 +1,273 @@
+/* Pagrindinis stilius */
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  min-width: 375px;
+  max-width: 1200px;
+  margin-inline: auto;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  line-height: 1.5rem;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+}
+
+figure {
+  margin: 0;
+}
+
+/* Header dalis*/
+
+.header {
+  background-image: url("../images/Backimg.jpg");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  height: 22rem;
+}
+
+.navbar {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 8rem;
+}
+
+.list-bar {
+  display: flex;
+  width: 50%;
+  gap: 1rem;
+  justify-content: space-evenly;
+  padding: initial;
+  list-style-type: none;
+}
+
+.list-bar a {
+  text-decoration: none;
+  color: black;
+}
+
+.logo {
+  color: orangered;
+  font-size: 1.5rem;
+  font-weight: bolder;
+  margin-left: 3rem;
+}
+
+.h1 {
+  color: white;
+  margin-left: 3rem;
+  margin-top: 4rem;
+  width: 50%;
+  line-height: 2.5rem;
+}
+
+.track-input {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 0.2rem;
+  margin-left: 3rem;
+  width: 25%;
+}
+
+.track-button {
+  background-color: orangered;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.2rem;
+}
+
+/* Main dalis */
+
+/* Freight sekcija */
+
+.article {
+  display: flex;
+  padding-inline: 4rem;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.article h3 {
+  color: orangered;
+}
+
+.freight-article {
+  flex-basis: 33%;
+  transform: translateY(-10%);
+}
+
+/* What We Offer sekcija */
+
+
+.What-We-Offer-section {
+  background-color: rgb(249, 247, 247);
+  align-content: center;
+  margin: auto;
+  width: 95%;
+  padding-left: 6rem;
+  padding-right: 6rem;
+  padding-bottom: 2rem
+
+}
+
+.h2-offer {
+  text-align: center;
+}
+
+
+.what-we-offer-grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: auto;
+  gap: 1rem;
+  grid-template-areas: 
+    "what-we1 what-we2 what-we3"
+    "what-we4 what-we5 what-we6";
+}
+
+.what-we {
+  text-align: left;
+  border: 1px solid lightgray;
+  border-radius: 0.3rem;
+  background-color: white;
+  padding: 1rem;
+}
+
+.what-we1 {
+  grid-area: what-we1;
+}
+
+.what-we2 {
+  grid-area: what-we2;
+}
+
+.what-we3 {
+  grid-area: what-we3;
+}
+
+.what-we4 {
+  grid-area: what-we4;
+}
+
+.what-we5 {
+  grid-area: what-we5;
+}
+
+.what-we6 {
+  grid-area: what-we6;
+}
+
+.offer-image {
+  width: 50px;
+  height: 50px;
+  margin-top: 1rem;
+}
+
+/* why Us sekcija */
+
+.Why-Us {
+  display: flex;
+}
+
+.Why-Us h3 {
+  color: orangered;
+}
+
+.why-us-describtion,
+.why-us-img {
+  flex-basis: 50%;
+  padding: 5rem;
+}
+
+.ul-why-us {
+  list-style-type: none;
+  padding: initial;
+  line-height: 2rem;
+}
+
+.ul-why-us li::before {
+  content: "✓";
+  color: orangered;
+}
+
+/* Footer sekcija */
+
+.footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Media Queries */
+
+/* @media screen (max-width: 991px) */
+
+
+@media (max-width: 991px) {
+  .what-we-offer-grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: auto;
+    gap: 1rem;
+    grid-template-areas: 
+      "what-we1 what-we2"
+      "what-we3 what-we4"
+      "what-we5 what-we6";
+  }
+}
+
+/* @media screen  (max-width: 767px) */
+
+@media (max-width: 767px) {
+
+.navbar {
+  padding-right: 18rem;
+}
+
+.article {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem; 
+}
+
+.freight-article {
+  display: flex;
+  flex-wrap: wrap;
+  flex-basis: 100%;
+  justify-content: center;
+}
+
+.what-we-offer-grid-container {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  margin: auto;
+  gap: 1rem;
+  grid-template-areas: 
+    "what-we1"
+    "what-we2"
+    "what-we3"
+    "what-we4"
+    "what-we5"
+    "what-we6";
+}
+
+.why-us-describtion,
+.why-us-img {
+  flex-basis: 100%;
+  padding: 5rem;
+}
+
+.Why-Us {
+  display: flex;
+  flex-wrap: wrap;
+}
+}
